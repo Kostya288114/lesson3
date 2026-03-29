@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 2</title>
+
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <!-- Задача 6 -->
+      <script>
+
+        let lenghtNumber = parseInt(prompt(`Введіть номер заголовків`,'4'))
+
+      for (let i = 1; i <= lenghtNumber ; i++) {
+        document.write(`<h1>Заголовок ${i}</h1>`)
+        for (let a = 1; a <= i; a++) {
+          document.write(`Розділ ${i},`)
+          for (let b = 1; b === 1; b++) {
+            document.write(` параграф ${a}`)
+            document.write("<br></br>")
+          }
+        }
+      }
+      </script>
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>
